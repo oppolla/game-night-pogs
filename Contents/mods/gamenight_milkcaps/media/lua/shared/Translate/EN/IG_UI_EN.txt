@@ -1,0 +1,8 @@
+IGUI_EN = {
+
+    IGUI_slamMilkCaps = "SLAM!",
+
+    IGUI_MilkCaps = "Cap",
+    IGUI_Slammers = "Slammer",
+
+}

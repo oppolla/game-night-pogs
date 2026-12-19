@@ -1,0 +1,8 @@
+name=Game Night - Milk Caps
+id=gamenight_milkcaps
+description=Caps are back...
+poster=poster.png
+require=\gamenight,
+author=Chuckleberry Finn
+icon=icon.png
+versionMin=42.0

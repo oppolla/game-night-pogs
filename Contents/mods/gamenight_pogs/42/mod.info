@@ -1,8 +1,0 @@
-name=Game Night - Pogs
-id=gamenight_pogs
-description=Pogs are back... in POG form
-poster=poster.png
-require=\gamenight,
-author=Chuckleberry Finn
-icon=icon.png
-versionMin=42.0

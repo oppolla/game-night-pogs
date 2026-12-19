@@ -1,0 +1,17 @@
+module Base
+{
+    model MilkCaps
+    {
+        mesh = WorldItems/Button,
+        texture = Item_MilkCaps/deckTexture,
+        scale = 0.5,
+    }
+
+    model Slammers
+    {
+        mesh = WorldItems/Button,
+        texture = Item_Slammers/deckTexture,
+        scale = 0.52,
+    }
+
+}

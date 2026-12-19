@@ -1,10 +1,9 @@
 version=1
 id=3222961733
-title=Game Night: Pogs
+title=Game Night: Milk Caps
 description=[h2]Add-On for [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3058279917]GameNight[/url].[/h2]
-description=[h3]Pogs are back... in POG form.[/h3]
 description=
-description=The hottest round collectables of 1993 is back! Find Pogs, play for keeps with your friends, ruin your friendship, become a Pog Champion. All this and more await you!
+description=The hottest round collectables of 1993 is back! Find caps and slammers, play for keeps with your friends, ruin your friendship, become a champion. All this and more await you!
 description=
 description=[url=https://discord.gg/SReMnbV4V7][img]https://raw.githubusercontent.com/Chuckleberry-Finn/chuckImages/main/PZmodCommBanner2.png[/img][/url]
 description=
@@ -12,6 +11,7 @@ description=[url=https://github.com/Chuckleberry-Finn/game-night][img]https://ra
 description=
 description=[b][i][h1] [/h1][/i][/b]
 description=
+description=[i]Unofficial, non-commercial fan mod. Not affiliated with or endorsed by POG Unlimited. POG® is a trademark of POG Unlimited.[/i]
 description=
 description=[h3]Copyright 2026 Oppolla and Chuckleberry Finn. This item is not authorized for posting on Steam, except under the Steam account(s) named Oppolla and Chuckleberry Finn.[/h3]
 tags=Build 41;Build 42;Multiplayer;Pop Culture;Silly/Fun
